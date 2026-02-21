@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Register Page</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #74ebd5, #9face6);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .container {
+        background-color: white;
+        padding: 25px 30px;
+        width: 350px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    label {
+        display: block;
+        margin-top: 12px;
+        font-weight: bold;
+        color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        outline: none;
+    }
+
+    input[type="radio"] {
+        margin-left: 10px;
+    }
+
+    .gender {
+        margin-top: 8px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        margin-top: 20px;
+        padding: 10px;
+        border: none;
+        background-color: #6a5acd;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #483d8b;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Register Page</h2>
+
+    <form action="do-registration">
+        <label>Name :</label>
+        <input type="text" name="name" placeholder="Enter your name">
+
+        <label>Email :</label>
+        <input type="email" name="email" placeholder="Enter your email">
+
+        <label>Password :</label>
+        <input type="password" name="password" placeholder="Enter your password">
+
+        <label>City :</label>
+        <select name="city">
+            <option>Select City</option>
+            <option>Pune</option>
+            <option>Mumbai</option>
+            <option>Delhi</option>
+        </select>
+
+        <label>Gender :</label>
+        <div class="gender">
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="FeMale"> Female
+        </div>
+
+        <input type="submit" value="Register">
+    </form>
+</div>
+
+</body>
+</html>
